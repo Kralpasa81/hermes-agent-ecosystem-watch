@@ -70,6 +70,12 @@ A rolling list of tools, platforms, and programs that matter for the Hermes-adja
 - Current watch note: **Nov 25, 2026** — announced after six months of internal use; works with Claude Code and Codex. ([announcement](https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs))
 - Sources: https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs
 
+### Orca (Stably AI)
+- Area: multi-agent orchestration desktop app for terminal coding agents
+- Why it matters: runs a fleet of CLI coding agents (Claude Code, Codex, Cursor CLI, OpenCode, Pi, Grok, and dozens more) in parallel — each in its own git worktree so parallel agents never overwrite each other — with a unified status UI, in-app code review, an experimental orchestration mode (a coordinator splits a task into subtasks and dispatches worker agents), a scriptable `orca` CLI, and an iOS/Android companion. A practical answer to "run several agents on the same codebase at once" and a rapidly-growing open-source counterpoint to single-agent CLIs.
+- Current watch note: **Nov 28, 2026** — v1.4.281 shipped; MIT-licensed, free (bring your own agent subscriptions), ~130k GitHub stars; docs and downloads at orca.dev. ([repo](https://github.com/stablyai/orca), [worktrees docs](https://orca.dev/docs/model/worktrees))
+- Sources: https://github.com/stablyai/orca | https://orca.dev
+
 ### DeepSeek Super-agent (DeepSeek Harness)
 - Area: open-source autonomous coding agent (research prototype)
 - Why it matters: an MIT-licensed, open-source coding agent that proactively watches developer group chats (GitHub, optional Feishu) and reproduces/fixes bugs without being summoned — the clearest open-source counter to Claude Code / Codex, and a template for "proactive" rather than prompted agents.
