@@ -3,6 +3,7 @@
 Chronological archive of the repository's daily watch notes.
 
 ## Entries
+- [2026-11-30](../daily/2026-11-30.md)
 - [2026-11-29](../daily/2026-11-29.md)
 - [2026-11-28](../daily/2026-11-28.md)
 - [2026-11-27](../daily/2026-11-27.md)
