@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-11-30](daily/2026-11-30.md)
+Latest daily note: [2026-12-01](daily/2026-12-01.md)
 
-- **Latest Hermes signal:** **Hermes Agent v0.23.5** (Nov 28) — latest stable, rolling ~338 PRs since v0.23.4 into the CLI/installers, Microsoft Store, Docker, and Hermes Cloud. Headline: CLI/TUI OSC 7577 program resume, idle gateway chats compacting in the background on every route, `read_file` negative-offset tails + directory listing, `search_files` "whole answer" reporting, a bounded default-plugins preflight, plugin OAuth redirect-URI pinning, Solstice on the stateless Interactions API, and new plugin API surfaces (turn origin, session-created, cron scheduling, gateway silence). ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5))
-- **Latest ecosystem signal:** **Google Workspace MCP servers + CLI GA** (Nov 24) — Google-hosted Workspace MCP servers (Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, Tasks) and the Workspace CLI (`gwscli`) are generally available, with a policy that from **Feb 1, 2027** AI agents must reach Workspace data via MCP/CLI rather than direct REST APIs. An interoperability/access push moving enterprise agent access onto MCP. ([announcement](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html))
+- **Latest Hermes signal:** **Gemini subscriptions expected in Hermes Agent (Dec 2)** — Google's Logan Kilpatrick hints the "first step" for Gemini plans in third-party harnesses lands Dec 2, and Nous is working with Google to bring paid Gemini subscriptions into Hermes "the approved way"; today Gemini in Hermes runs on an API key. The long-teased **Hermes Desktop redesign** (multi-agent home screen, unified routines/skills/plugins/tools pages, plus a mobile-app / proactivity / Bots Market roadmap) is also due to open for trial this week. ([TestingCatalog](https://www.testingcatalog.com/gemini-subscriptions-may-reach-hermes-agent-on-december-2/), [TestingCatalog](https://www.testingcatalog.com/nous-research-readies-hermes-desktop-redesign-for-next-week))
+- **Latest ecosystem signal:** **Cursor becomes Grok Build** (Nov 30) — SpaceXSI retires the Cursor name and rewrites the desktop app from scratch (3–10x faster) with a new Agents Window (open beta) built to run dozens/hundreds of agents in parallel outside VS Code internals. ([TestingCatalog](https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-11-30
+- **Last update:** 2026-12-01
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
