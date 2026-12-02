@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-01](daily/2026-12-01.md)
+Latest daily note: [2026-12-02](daily/2026-12-02.md)
 
-- **Latest Hermes signal:** **Gemini subscriptions expected in Hermes Agent (Dec 2)** — Google's Logan Kilpatrick hints the "first step" for Gemini plans in third-party harnesses lands Dec 2, and Nous is working with Google to bring paid Gemini subscriptions into Hermes "the approved way"; today Gemini in Hermes runs on an API key. The long-teased **Hermes Desktop redesign** (multi-agent home screen, unified routines/skills/plugins/tools pages, plus a mobile-app / proactivity / Bots Market roadmap) is also due to open for trial this week. ([TestingCatalog](https://www.testingcatalog.com/gemini-subscriptions-may-reach-hermes-agent-on-december-2/), [TestingCatalog](https://www.testingcatalog.com/nous-research-readies-hermes-desktop-redesign-for-next-week))
-- **Latest ecosystem signal:** **Cursor becomes Grok Build** (Nov 30) — SpaceXSI retires the Cursor name and rewrites the desktop app from scratch (3–10x faster) with a new Agents Window (open beta) built to run dozens/hundreds of agents in parallel outside VS Code internals. ([TestingCatalog](https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/))
+- **Latest Hermes signal:** **Hermes Agent v0.23.6** (patch, dated Dec 1, published Dec 2) rolls ~586 PRs since v0.23.5 into CLI/installers, Microsoft Store, Docker, and Hermes Cloud. Messaging providers (Feishu/Lark, QQ Bot, DingTalk, Weixin) move out of core into plugins, the ByteRover and RetainDB memory providers are removed, and a cron Inbox for scheduled-job results plus `/usage` prompt-cache (live/cold) visibility surface ahead of the v0.24.0 curated notes. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6))
+- **Latest ecosystem signal:** **OpenAI Codex Cloud gains browser + desktop control** (Nov 30) — cloud Codex tasks can open a browser/desktop, click through an app, reproduce a bug, and verify the fix end-to-end without a local machine; plus **GitHub Copilot for JetBrains** scheduled automations + model changes. ([Neowin](https://www.neowin.net/news/openais-codex-cloud-can-now-use-a-browser-and-desktop-to-build-and-test-apps/))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-01
+- **Last update:** 2026-12-02
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
