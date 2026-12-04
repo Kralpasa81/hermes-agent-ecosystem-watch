@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-03](daily/2026-12-03.md)
+Latest daily note: [2026-12-04](daily/2026-12-04.md)
 
-- **Latest Hermes signal:** **Hermes Desktop redesign lands in mainline (Dec 2–3)** — the multi-agent navigation overhaul teased for this week is merging: a Global Nav Sidebar, the Foundations 03.1 page tab bar, and list-panel removal ([#163252](https://github.com/NousResearch/hermes-agent/pull/163252)), plus a cluster of auth/credential fixes (token refresh no longer signs Claude Code out; `/model` switch keeps the route's credential) and approval hardening for wrapped/encoded commands ([#162901](https://github.com/NousResearch/hermes-agent/pull/162901)). Not yet in a stable release.
-- **Latest ecosystem signal:** **OpenAI models return to Grok Build (Dec 2)** — OpenAI and SpaceX (xAI) agreed to restore OpenAI models in the tool formerly known as Cursor, reversing OpenAI's August exit plan; GPT-6.2 **Astra** is the named model, with no price/duration/availability terms public. ([Reuters](https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/))
+- **Latest Hermes signal:** **Hermes MCP client flips to SDK v2 "discover-first" (canary, Dec 4)** — the Dec 4 canary (`v0.23.6+canary.20261204T064749Z`) reworks Hermes' MCP client to prefer the stateless SDK v2 server/discover-first protocol (with 2026-07-28 404 handling and a fail-closed `policy.py`) and simplifies `hermes mcp` to 6 verbs + `get`/`logout`/`--json`. An interoperability step toward the stateless 2026-07-28 spec; canary only, not yet stable. ([canary](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261204T064749Z-v0.23.6))
+- **Latest ecosystem signal:** **GitHub Copilot retires six models on Dec 14** — Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3 leave every Copilot surface (announced Nov 13); replacements are Fable 5.2, Haiku 5.5, Gemini 4 Hydrogen, Gemini 4 Carbon and Grok 4.7 (Kimi K3 TBA). A concrete access deadline ~10 days out for teams pinning model names. ([changelog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-03
+- **Last update:** 2026-12-04
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.

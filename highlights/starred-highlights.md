@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-04
+- ⭐ **Hermes MCP client moves to SDK v2 "discover-first" (canary, Dec 4):** The Dec 4 canary (`v0.23.6+canary.20261204T064749Z`) reworks Hermes' MCP client to prefer the stateless **SDK v2 server/discover-first** protocol (with 2026-07-28 404 handling and a fail-closed `policy.py`), and simplifies `hermes mcp` to 6 verbs + `get`/`logout`/`--json` while collapsing the MCP auth/connection/reconcile modules. An interoperability step aligning Hermes' MCP surface with the stateless 2026-07-28 spec — canary only, not yet stable. ([canary](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261204T064749Z-v0.23.6))
+
 ### 2026-12-03
 - ⭐ **OpenAI models return to Grok Build (Dec 2):** OpenAI and SpaceX (xAI) agreed to restore OpenAI models in Grok Build (the tool formerly known as Cursor), reversing OpenAI's August plan to stop supplying models after SpaceX acquired Cursor. GPT-6.2 **Astra** is the named model; no price, contract value, duration, or availability terms are public, and OpenAI frames it as an "engineering/technical progress" outcome. A distribution/interoperability signal: a frontier model supplier keeps its newest tier inside a rival-owned editor. ([Reuters](https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/))
 - ⭐ **Hermes Desktop redesign merges into mainline (Dec 2–3):** The multi-agent navigation overhaul teased for "this week" is landing — a Global Nav Sidebar, Foundations 03.1 page tab bar, list-panel removal ([#163252](https://github.com/NousResearch/hermes-agent/pull/163252)), and Routines list/detail aligned to Figma ([#163296](https://github.com/NousResearch/hermes-agent/pull/163296)). Still mainline, not yet in a stable release. A workflow/UX signal for Hermes users.
