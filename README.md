@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-04](daily/2026-12-04.md)
+Latest daily note: [2026-12-05](daily/2026-12-05.md)
 
-- **Latest Hermes signal:** **Hermes MCP client flips to SDK v2 "discover-first" (canary, Dec 4)** — the Dec 4 canary (`v0.23.6+canary.20261204T064749Z`) reworks Hermes' MCP client to prefer the stateless SDK v2 server/discover-first protocol (with 2026-07-28 404 handling and a fail-closed `policy.py`) and simplifies `hermes mcp` to 6 verbs + `get`/`logout`/`--json`. An interoperability step toward the stateless 2026-07-28 spec; canary only, not yet stable. ([canary](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261204T064749Z-v0.23.6))
-- **Latest ecosystem signal:** **GitHub Copilot retires six models on Dec 14** — Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3 leave every Copilot surface (announced Nov 13); replacements are Fable 5.2, Haiku 5.5, Gemini 4 Hydrogen, Gemini 4 Carbon and Grok 4.7 (Kimi K3 TBA). A concrete access deadline ~10 days out for teams pinning model names. ([changelog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/))
+- **Latest Hermes signal:** **Hermes MCP client flips to SDK v2 "discover-first" (canary, Dec 4)** — the Dec 4 canary (`v0.23.6+canary.20261204T064749Z`) reworks Hermes' MCP client to prefer the stateless SDK v2 server/discover-first protocol (with 2026-07-28 404 handling and a fail-closed `policy.py`) and simplifies `hermes mcp` to 6 verbs + `get`/`logout`/`--json`. An interoperability step toward the stateless 2026-07-28 spec; canary only, not yet stable. No new Hermes release or canary has landed since (as of Dec 5). ([canary](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261204T064749Z-v0.23.6))
+- **Latest ecosystem signal:** **OpenAI retires GPT-5.6 Sol and Terra in ChatGPT + Codex (effective Dec 23)** — GPT-5.6 Sol leaves ChatGPT Chat, and both Sol and Terra leave ChatGPT Work and Codex, with an automatic thread-switch on the next message after Dec 23 (Sol → GPT-6.2 Sol, Terra → GPT-6.1 Terra) and no opt-out; GPT-5.6 Luna remains in Work/Codex and GPT-5.6 Sol stays via Daybreak Blue. A concrete migration deadline for teams pinning model names. ([Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-04
+- **Last update:** 2026-12-05
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
