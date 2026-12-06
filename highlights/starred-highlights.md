@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-06
+- ⭐ **Hermes OpenShell sandbox plugin (announced Dec 3):** Nous's first-party `openshell` plugin runs one Hermes profile's backend inside an NVIDIA OpenShell sandbox (CNCF), giving OS-enforced control over the folders/websites the agent can reach and masking API keys and provider sign-ins — the sandbox holds placeholders, and OpenShell injects the real key only into requests to the matching provider. Per-profile toggle (`hermes -p <profile> sandbox on` or the Desktop Sandbox page), and switching off lists the cron jobs/scripts/hooks the sandboxed profile changed with revert/keep choices. Beta on Windows 11, macOS, Linux. A security + interoperability signal: OS-enforced process isolation and credential masking for a Hermes profile. ([marketplace](https://hermes-agent.nousresearch.com/marketplace/openshell))
+
 ### 2026-12-05
 - ⭐ **OpenAI retires GPT-5.6 Sol and Terra in ChatGPT + Codex (effective Dec 23):** GPT-5.6 Sol leaves ChatGPT Chat, and both Sol and Terra leave ChatGPT Work and Codex, with an automatic thread-switch on the next message after Dec 23 (Sol → GPT-6.2 Sol, Terra → GPT-6.1 Terra) and no opt-out. GPT-5.6 Luna remains in Work/Codex, and GPT-5.6 Sol stays reachable via Daybreak Blue. In Codex the models left the picker Dec 2; a config that sets `reasoning_effort=none` on Sol will break on GPT-6.2 Sol. A limits/access + migration-deadline signal for a major coding agent. ([Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes))
 

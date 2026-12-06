@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-05](daily/2026-12-05.md)
+Latest daily note: [2026-12-06](daily/2026-12-06.md)
 
-- **Latest Hermes signal:** **Hermes MCP client flips to SDK v2 "discover-first" (canary, Dec 4)** — the Dec 4 canary (`v0.23.6+canary.20261204T064749Z`) reworks Hermes' MCP client to prefer the stateless SDK v2 server/discover-first protocol (with 2026-07-28 404 handling and a fail-closed `policy.py`) and simplifies `hermes mcp` to 6 verbs + `get`/`logout`/`--json`. An interoperability step toward the stateless 2026-07-28 spec; canary only, not yet stable. No new Hermes release or canary has landed since (as of Dec 5). ([canary](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261204T064749Z-v0.23.6))
-- **Latest ecosystem signal:** **OpenAI retires GPT-5.6 Sol and Terra in ChatGPT + Codex (effective Dec 23)** — GPT-5.6 Sol leaves ChatGPT Chat, and both Sol and Terra leave ChatGPT Work and Codex, with an automatic thread-switch on the next message after Dec 23 (Sol → GPT-6.2 Sol, Terra → GPT-6.1 Terra) and no opt-out; GPT-5.6 Luna remains in Work/Codex and GPT-5.6 Sol stays via Daybreak Blue. A concrete migration deadline for teams pinning model names. ([Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes))
+- **Latest Hermes signal:** **Hermes OpenShell sandbox plugin (announced Dec 3)** — Nous's first-party `openshell` plugin runs a Hermes profile's backend inside an NVIDIA OpenShell sandbox (CNCF), giving OS-enforced control over the files/sites the agent can reach, masking API keys/sign-ins (the sandbox holds placeholders; OpenShell injects the real key only into the matching provider's requests), and offering per-profile on/off with a revert/keep review at switch-off. Beta on Windows 11, macOS, Linux. No new stable release or canary since the Dec 4 canary. ([marketplace](https://hermes-agent.nousresearch.com/marketplace/openshell))
+- **Latest ecosystem signal:** **Google Antigravity passes 5M weekly users and resets Gemini quotas (Dec 5)** — Google DeepMind's Varun Mohan announced the milestone and a blanket quota reset, a patch following a Dec 1 adjustment that paid Ultra subscribers say cut weekly allowances ~40%; the wave also adds a `/swarm` command, an in-sandbox interactive terminal, Git integration, 80+ plugins, and scheduled cloud tasks. ([Startup Fortune](https://startupfortune.com/google-says-antigravity-has-5-million-weekly-users-and-resets-gemini-quotas/))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-05
+- **Last update:** 2026-12-06
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
