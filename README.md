@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-06](daily/2026-12-06.md)
+Latest daily note: [2026-12-07](daily/2026-12-07.md)
 
 - **Latest Hermes signal:** **Hermes OpenShell sandbox plugin (announced Dec 3)** — Nous's first-party `openshell` plugin runs a Hermes profile's backend inside an NVIDIA OpenShell sandbox (CNCF), giving OS-enforced control over the files/sites the agent can reach, masking API keys/sign-ins (the sandbox holds placeholders; OpenShell injects the real key only into the matching provider's requests), and offering per-profile on/off with a revert/keep review at switch-off. Beta on Windows 11, macOS, Linux. No new stable release or canary since the Dec 4 canary. ([marketplace](https://hermes-agent.nousresearch.com/marketplace/openshell))
 - **Latest ecosystem signal:** **Google Antigravity passes 5M weekly users and resets Gemini quotas (Dec 5)** — Google DeepMind's Varun Mohan announced the milestone and a blanket quota reset, a patch following a Dec 1 adjustment that paid Ultra subscribers say cut weekly allowances ~40%; the wave also adds a `/swarm` command, an in-sandbox interactive terminal, Git integration, 80+ plugins, and scheduled cloud tasks. ([Startup Fortune](https://startupfortune.com/google-says-antigravity-has-5-million-weekly-users-and-resets-gemini-quotas/))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-06
+- **Last update:** 2026-12-07
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
