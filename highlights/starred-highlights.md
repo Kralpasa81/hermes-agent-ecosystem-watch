@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-08
+- ⭐ **GitHub Copilot Fusion is GA on all Copilot plans (Dec 7):** The multi-model router (from Project HydraFusion) chooses models, workflow, and reasoning effort per turn — Single, Cascade, or Critique — and now ranks **#1 on the independent Artificial Analysis Coding Agent Index v2.1** (score 60) at **$4.13/task**, the lowest cost of the top five (~67% cheaper and roughly half the tokens/time of Claude Code + Opus 5.5 max, which costs $12.61/task). Terminal-Bench 4.1 stays 71.2% (5.4 pts ahead of Opus 5.5 / Fable 5.2) at 88% less cost than Fable 5.2 and 57% less than Opus 5.5; a "one root model owns the conversation" design holds a 95% prompt-cache hit rate while moving work between models. Paid Copilot plans get 30% off model costs through Dec 31. A capability + cost signal for multi-model agent routing. ([GitHub blog](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/))
+
 ### 2026-12-06
 - ⭐ **Hermes OpenShell sandbox plugin (announced Dec 3):** Nous's first-party `openshell` plugin runs one Hermes profile's backend inside an NVIDIA OpenShell sandbox (CNCF), giving OS-enforced control over the folders/websites the agent can reach and masking API keys and provider sign-ins — the sandbox holds placeholders, and OpenShell injects the real key only into requests to the matching provider. Per-profile toggle (`hermes -p <profile> sandbox on` or the Desktop Sandbox page), and switching off lists the cron jobs/scripts/hooks the sandboxed profile changed with revert/keep choices. Beta on Windows 11, macOS, Linux. A security + interoperability signal: OS-enforced process isolation and credential masking for a Hermes profile. ([marketplace](https://hermes-agent.nousresearch.com/marketplace/openshell))
 

@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-07](daily/2026-12-07.md)
+Latest daily note: [2026-12-08](daily/2026-12-08.md)
 
-- **Latest Hermes signal:** **Hermes OpenShell sandbox plugin (announced Dec 3)** — Nous's first-party `openshell` plugin runs a Hermes profile's backend inside an NVIDIA OpenShell sandbox (CNCF), giving OS-enforced control over the files/sites the agent can reach, masking API keys/sign-ins (the sandbox holds placeholders; OpenShell injects the real key only into the matching provider's requests), and offering per-profile on/off with a revert/keep review at switch-off. Beta on Windows 11, macOS, Linux. No new stable release or canary since the Dec 4 canary. ([marketplace](https://hermes-agent.nousresearch.com/marketplace/openshell))
-- **Latest ecosystem signal:** **Google Antigravity passes 5M weekly users and resets Gemini quotas (Dec 5)** — Google DeepMind's Varun Mohan announced the milestone and a blanket quota reset, a patch following a Dec 1 adjustment that paid Ultra subscribers say cut weekly allowances ~40%; the wave also adds a `/swarm` command, an in-sandbox interactive terminal, Git integration, 80+ plugins, and scheduled cloud tasks. ([Startup Fortune](https://startupfortune.com/google-says-antigravity-has-5-million-weekly-users-and-resets-gemini-quotas/))
+- **Latest Hermes signal:** **Hermes Cloud machines auto-appear in Desktop/Web (merged Dec 7)** — Cloud machines on your Nous login now show up automatically in Hermes Desktop and the Webapp, with the ability to disconnect one without signing out (main, not yet released). No new stable release since **v0.23.6 (Dec 2)**; daily canaries continue, and the Dec 4 canary's MCP SDK-v2 "discover-first" rework is still the last documented canary change. The **OpenShell sandbox plugin (Dec 3)** remains the strongest recent Hermes signal. ([X](https://x.com/iamlukethedev/status/2130162272740024327))
+- **Latest ecosystem signal:** **GitHub Copilot Fusion is GA on all plans (Dec 7)** — the multi-model router now ranks **#1 on the Artificial Analysis Coding Agent Index v2.1** (score 60, $4.13/task) at ~1/3 the per-task cost of Claude Code + Opus 5.5 (max), using turn-by-turn Single/Cascade/Critique routing and a one-root-model cache design; 30% off model costs through Dec 31. ([GitHub blog](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-07
+- **Last update:** 2026-12-08
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
