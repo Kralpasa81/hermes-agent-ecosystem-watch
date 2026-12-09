@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-08](daily/2026-12-08.md)
+Latest daily note: [2026-12-09](daily/2026-12-09.md)
 
-- **Latest Hermes signal:** **Hermes Cloud machines auto-appear in Desktop/Web (merged Dec 7)** — Cloud machines on your Nous login now show up automatically in Hermes Desktop and the Webapp, with the ability to disconnect one without signing out (main, not yet released). No new stable release since **v0.23.6 (Dec 2)**; daily canaries continue, and the Dec 4 canary's MCP SDK-v2 "discover-first" rework is still the last documented canary change. The **OpenShell sandbox plugin (Dec 3)** remains the strongest recent Hermes signal. ([X](https://x.com/iamlukethedev/status/2130162272740024327))
+- **Latest Hermes signal:** **Hermes Agent v1.0.0 — The Olympus Release (Dec 8)** — Hermes is out of beta. A redesigned Desktop + Webapp (default), permissioned remote/Cloud desktop access (Settings → Machines → Your computer), Hermes Cloud machines auto-appearing with Backup & Transfer / `hermes cloud transfer`, always-on behavior (login startup, live channels, polite restart), a self-managing prompt cache (`prompt_caching.cache_ttl: auto`, ~15% lower API spend), crash-resilient subagents, one-screen MCP (`/mcp` / `hermes mcp`), gateway-hosted group chats + a routines Inbox, one-question free setup, Esc-Esc rewind, and ~50x faster installers. Plugin catalog ~2,900 entries. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0))
 - **Latest ecosystem signal:** **GitHub Copilot Fusion is GA on all plans (Dec 7)** — the multi-model router now ranks **#1 on the Artificial Analysis Coding Agent Index v2.1** (score 60, $4.13/task) at ~1/3 the per-task cost of Claude Code + Opus 5.5 (max), using turn-by-turn Single/Cascade/Critique routing and a one-root-model cache design; 30% off model costs through Dec 31. ([GitHub blog](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-08
+- **Last update:** 2026-12-09
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
