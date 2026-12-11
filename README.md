@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-10](daily/2026-12-10.md)
+Latest daily note: [2026-12-11](daily/2026-12-11.md)
 
-- **Latest Hermes signal:** **Hermes Agent v1.0.0 — The Olympus Release (Dec 8)** — Hermes is out of beta. A redesigned Desktop + Webapp (default), permissioned remote/Cloud desktop access (Settings → Machines → Your computer), Hermes Cloud machines auto-appearing with Backup & Transfer / `hermes cloud transfer`, always-on behavior (login startup, live channels, polite restart), a self-managing prompt cache (`prompt_caching.cache_ttl: auto`, ~15% lower API spend), crash-resilient subagents, one-screen MCP (`/mcp` / `hermes mcp`), gateway-hosted group chats + a routines Inbox, one-question free setup, Esc-Esc rewind, and ~50x faster installers. Plugin catalog ~2,900 entries. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0))
+- **Latest Hermes signal:** **Hermes Agent v1.0.2 (Dec 11)** — ships the desktop builds v1.0.1 left out: macOS (`.dmg`/`.zip`), Windows (x64/arm64/universal), and Linux AppImages (x64/arm64) now run the same version as the CLI, Store, and Docker, with self-update from `.dmg`/`.exe`, desktop fixes (chat-switch flicker, live-dictation transcript, Portal Simple controls, signed-out Webapp box), path-scoped `hermes import` restores with an exact `--keep-host` undo point, and a NixOS home-routing fix. Follows **v1.0.1** (Dec 10, ~311 PRs since v1.0.0). ([v1.0.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2), [v1.0.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1))
 - **Latest ecosystem signal:** **Claude async tools + Managed Agents permission policies (Dec 9)** — the Messages API and Managed Agents now support asynchronous tool execution (Claude keeps working while a slow tool runs), and permission policies extend to custom tools (`auto` / `always_ask` / `always_allow`), alongside a self-hosted-agent pause switch and a Workload Authorization Grant (WAG) beta. ([release notes](https://platform.claude.com/docs/en/release-notes/overview))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-10
+- **Last update:** 2026-12-11
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
