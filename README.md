@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-11](daily/2026-12-11.md)
+Latest daily note: [2026-12-12](daily/2026-12-12.md)
 
 - **Latest Hermes signal:** **Hermes Agent v1.0.2 (Dec 11)** — ships the desktop builds v1.0.1 left out: macOS (`.dmg`/`.zip`), Windows (x64/arm64/universal), and Linux AppImages (x64/arm64) now run the same version as the CLI, Store, and Docker, with self-update from `.dmg`/`.exe`, desktop fixes (chat-switch flicker, live-dictation transcript, Portal Simple controls, signed-out Webapp box), path-scoped `hermes import` restores with an exact `--keep-host` undo point, and a NixOS home-routing fix. Follows **v1.0.1** (Dec 10, ~311 PRs since v1.0.0). ([v1.0.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2), [v1.0.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1))
-- **Latest ecosystem signal:** **Claude async tools + Managed Agents permission policies (Dec 9)** — the Messages API and Managed Agents now support asynchronous tool execution (Claude keeps working while a slow tool runs), and permission policies extend to custom tools (`auto` / `always_ask` / `always_allow`), alongside a self-hosted-agent pause switch and a Workload Authorization Grant (WAG) beta. ([release notes](https://platform.claude.com/docs/en/release-notes/overview))
+- **Latest ecosystem signal:** **Claude Code 2.1.346 (Dec 11)** — MCP/observability/gateway/sandbox hardening: `claude mcp get` redacts secret header/env values, background MCP tool results over 50k chars are saved to a file instead of consuming context, OTel spans gain `error.type`/request settings/tool names, `cc_entrypoint` is added to `metadata.user_id` for LLM-gateway attribution, macOS gains `sandbox.allowNewRepositories`, and Linux (breaking) launches the system `bwrap`/`socat`. Plus ~58 bug fixes. ([changelog](https://code.claude.com/docs/en/changelog))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-11
+- **Last update:** 2026-12-12
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
