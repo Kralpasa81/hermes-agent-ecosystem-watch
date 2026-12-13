@@ -12,6 +12,10 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-13
+- ⭐ **Hermes Agent v1.0.3 (Dec 12):** the first stable patch after the v1.0.2 platform rollout, rolling ~372 PRs since v1.0.2 into every channel. Its headline fix is the Windows Store-style app's in-app update, which failed with error `0x80073D02` while the background gateway was running — from v1.0.3 the updater drains the gateway itself. Full curated notes ship with v1.1.0. A reliability + access signal, primarily for Windows users. ([v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3))
+- ⭐ **GPT-6.3 Astra in the OpenAI API (Dec 11):** a new frontier model for demanding coding, analysis, and research work, following GPT-6.2 Astra/Sol (Nov 17) in a rapid release cadence. A capability/access signal for agent and API workloads. ([Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes))
+
 ### 2026-12-12
 - ⭐ **Claude Code 2.1.346 hardens its MCP / observability / gateway surface (Dec 11):** `claude mcp get` now redacts secret header and environment values (tokens render as `[REDACTED]`), and background MCP tool results over 50,000 chars are saved to a file rather than consuming context (`anthropic/maxResultSizeChars` to raise it). OpenTelemetry spans gain `error.type`, request settings and tool names, with `OTEL_LOG_SYSTEM_PROMPTS` adding system prompts; failed turns now report status `error`. A `cc_entrypoint` value is added to `metadata.user_id` for LLM-gateway attribution, and macOS gains `sandbox.allowNewRepositories` for sandboxed git clones. A reliability + interoperability signal for the MCP-and-gateway tooling layer (same surface Hermes operates in). ([changelog](https://code.claude.com/docs/en/changelog))
 
