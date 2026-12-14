@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-13](daily/2026-12-13.md)
+Latest daily note: [2026-12-14](daily/2026-12-14.md)
 
-- **Latest Hermes signal:** **Hermes Agent v1.0.3 (Dec 12)** — patch release rolling ~372 PRs since v1.0.2 into every channel (macOS `.dmg`/`.zip`, Windows installers, Linux AppImages, Microsoft Store, CLI, Docker, Hermes Cloud). Fixes the Windows Store-style app's in-app update, which failed with `0x80073D02` while the gateway ran; from this release on, in-app updates drain the gateway themselves. Follows **v1.0.2** (Dec 11, desktop builds complete) and **v1.0.1** (Dec 10, ~311 PRs since v1.0.0). ([v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3))
-- **Latest ecosystem signal:** **GPT-6.3 Astra in the OpenAI API (Dec 11)** — a new frontier model for demanding coding, analysis, and research work. ([Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes))
+- **Latest Hermes signal:** **Hermes Agent v1.0.3 (Dec 12)** remains the current stable. The daily canary `canary.20261214T070524Z-v1.0.3` (Dec 14) adds Desktop sign-in to CLI-backed providers with multi-account, `ConfigStore` cross-process locking + atomic key-level writes, manual `/compress` via Responses `compaction_trigger`, and Codex Responses video analysis (sampled frames + `input_audio`). ([v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3), [canary](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T070524Z-v1.0.3))
+- **Latest ecosystem signal:** **GitHub Copilot retires six models (effective Dec 14)** — Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, Kimi K3 leave every Copilot surface (Kimi K3 successor TBA). Also, **Google's business Gemini agent goes multi-model** (Claude now, OpenAI in preview this week). ([changelog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/), [Axios](https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-13
+- **Last update:** 2026-12-14
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
