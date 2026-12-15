@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-14](daily/2026-12-14.md)
+Latest daily note: [2026-12-15](daily/2026-12-15.md)
 
-- **Latest Hermes signal:** **Hermes Agent v1.0.3 (Dec 12)** remains the current stable. The daily canary `canary.20261214T070524Z-v1.0.3` (Dec 14) adds Desktop sign-in to CLI-backed providers with multi-account, `ConfigStore` cross-process locking + atomic key-level writes, manual `/compress` via Responses `compaction_trigger`, and Codex Responses video analysis (sampled frames + `input_audio`). ([v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3), [canary](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T070524Z-v1.0.3))
-- **Latest ecosystem signal:** **GitHub Copilot retires six models (effective Dec 14)** — Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, Kimi K3 leave every Copilot surface (Kimi K3 successor TBA). Also, **Google's business Gemini agent goes multi-model** (Claude now, OpenAI in preview this week). ([changelog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/), [Axios](https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic))
+- **Latest Hermes signal:** **Hermes Agent v1.0.4 (Dec 14)** is the current stable — a patch rolling ~146 PRs (480 non-merge commits) into every channel. Headlines: Desktop **composer autocomplete from past prompts**, **provider sign-in from the desktop app** with multi-account, live voice/dictation waveform, **plugin auto-update on by default**, `security.require_https_downloads`, and cross-process (CAS) config writes. ([v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4))
+- **Latest ecosystem signal:** **GitHub Copilot Day (Dec 15)** runs today; Copilot also added **programmatic tool calling** (public preview, Dec 10) and **GPT-6.3 Astra GA** (Dec 11). ([event](https://github.com/events/github-copilot-day/2026-12), [tool calling](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/), [Astra](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-14
+- **Last update:** 2026-12-15
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
