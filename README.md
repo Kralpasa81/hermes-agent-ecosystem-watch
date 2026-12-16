@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-15](daily/2026-12-15.md)
+Latest daily note: [2026-12-16](daily/2026-12-16.md)
 
-- **Latest Hermes signal:** **Hermes Agent v1.0.4 (Dec 14)** is the current stable — a patch rolling ~146 PRs (480 non-merge commits) into every channel. Headlines: Desktop **composer autocomplete from past prompts**, **provider sign-in from the desktop app** with multi-account, live voice/dictation waveform, **plugin auto-update on by default**, `security.require_https_downloads`, and cross-process (CAS) config writes. ([v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4))
-- **Latest ecosystem signal:** **GitHub Copilot Day (Dec 15)** runs today; Copilot also added **programmatic tool calling** (public preview, Dec 10) and **GPT-6.3 Astra GA** (Dec 11). ([event](https://github.com/events/github-copilot-day/2026-12), [tool calling](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/), [Astra](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/))
+- **Latest Hermes signal:** **Hermes Agent v1.0.4 (Dec 14)** remains the stable (patch rolling ~146 PRs / 480 non-merge commits into every channel); daily canaries continue, and a new **"Icarus" Labs companion for Desktop** has surfaced in the catalog. ([v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4))
+- **Latest ecosystem signal:** **Claude Duet is out of research preview (Dec 10)** — Anthropic's proactive-agent app dropped its waitlist (Pro/Max/Ultra, 150+ countries), with **Team plans enabling Dec 17**. ([article](https://claude.com/resources/articles/claude-duet), [changelog](https://claude.com/changelog/claude-duet-out-of-research-preview))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-15
+- **Last update:** 2026-12-16
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.

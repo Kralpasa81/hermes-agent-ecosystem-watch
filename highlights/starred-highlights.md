@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-16
+- ⭐ **Claude Duet leaves research preview (Dec 10), Team rollout Dec 17:** Anthropic's standalone proactive-agent app (Claude works proactively rather than waiting to be asked) dropped its waitlist and opened to Pro / Max / Ultra plans in 150+ countries. The release "finishes more of the work, interrupts you less often", integrates more deeply with other Claude products, and surfaces more of its activity (reports note it asks for approval ~a third less often, with a watchable/take-over-able browser from a Tasks tab). Team plans switch on Dec 17; EEA / UK / Switzerland support is still pending. A limits/access signal for the "always-on proactive agent" category, now with Anthropic as a shipping player alongside OpenAI Dots, Meta Muse, xAI Grok Bots, and Perplexity Teammates. ([article](https://claude.com/resources/articles/claude-duet), [changelog](https://claude.com/changelog/claude-duet-out-of-research-preview))
+
 ### 2026-12-15
 - ⭐ **Hermes Agent v1.0.4 (Dec 14):** a patch rolling ~146 PRs (480 non-merge commits, 1,353 files) into every channel. Real changes for users: **Desktop composer autocomplete from past prompts** (like the CLI) and model lists that refresh on open; **live mic words + waveform** in voice calls, Voice Chat, and dictation (with "Dictate" as a single on/off switch); **sign-in to CLI-backed providers and multi-account from the desktop app**; **remote execution as a plain On/Off switch**; **plugin auto-update now on by default**; `security.require_https_downloads` to opt out of the plain-HTTP npm mirror; and a cross-process lock + compare-and-set for config writes. A capability + reliability signal; full curated notes still land with v1.1.0. ([v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4))
 
