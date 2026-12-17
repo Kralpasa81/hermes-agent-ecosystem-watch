@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-16](daily/2026-12-16.md)
+Latest daily note: [2026-12-17](daily/2026-12-17.md)
 
-- **Latest Hermes signal:** **Hermes Agent v1.0.4 (Dec 14)** remains the stable (patch rolling ~146 PRs / 480 non-merge commits into every channel); daily canaries continue, and a new **"Icarus" Labs companion for Desktop** has surfaced in the catalog. ([v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4))
-- **Latest ecosystem signal:** **Claude Duet is out of research preview (Dec 10)** — Anthropic's proactive-agent app dropped its waitlist (Pro/Max/Ultra, 150+ countries), with **Team plans enabling Dec 17**. ([article](https://claude.com/resources/articles/claude-duet), [changelog](https://claude.com/changelog/claude-duet-out-of-research-preview))
+- **Latest Hermes signal:** **Hermes Agent v1.0.6 (Dec 16)** fixes Hermes Cloud mobile push-notification pairing (notifications stay available in relay mode and survive a gateway restart), alongside **v1.0.5** (same day) adding named SSH machines + `hermes machines` and Codex quota reset times. ([v1.0.6](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6), [v1.0.5](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5))
+- **Latest ecosystem signal:** **OpenAI Codex CLI 0.178.0** makes **GPT-6.3 Astra the default model** (also on Bedrock/Vertex), and OpenAI folds ChatGPT + Codex into a shared usage allowance. ([changelog](https://developers.openai.com/codex/changelog))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-16
+- **Last update:** 2026-12-17
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
