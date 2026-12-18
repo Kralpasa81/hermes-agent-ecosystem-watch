@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-17](daily/2026-12-17.md)
+Latest daily note: [2026-12-18](daily/2026-12-18.md)
 
-- **Latest Hermes signal:** **Hermes Agent v1.0.6 (Dec 16)** fixes Hermes Cloud mobile push-notification pairing (notifications stay available in relay mode and survive a gateway restart), alongside **v1.0.5** (same day) adding named SSH machines + `hermes machines` and Codex quota reset times. ([v1.0.6](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6), [v1.0.5](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5))
+- **Latest Hermes signal:** **Hermes Agent mobile app (Dec 16)** — a first-party client for iOS / iPadOS / Android that talks to the same agent and lets you pick work back up on desktop/web (optimized for iPhone Duo and iPad; ~1.3M views on X within hours). Same window: **Kling 4.5** lands in Hermes via a Nous Portal subscription (Dec 17). ([launch](https://x.com/NousResearch/status/2133245112713109840), [Kling](https://x.com/Teknium/status/2132939600171814996))
 - **Latest ecosystem signal:** **OpenAI Codex CLI 0.178.0** makes **GPT-6.3 Astra the default model** (also on Bedrock/Vertex), and OpenAI folds ChatGPT + Codex into a shared usage allowance. ([changelog](https://developers.openai.com/codex/changelog))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-17
+- **Last update:** 2026-12-18
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.

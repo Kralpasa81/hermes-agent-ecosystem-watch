@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-18
+- ⭐ **Hermes Agent mobile app (Dec 16):** Nous shipped a first-party Hermes client for iOS / iPadOS / Android — "optimized for iPhone Duo and iPad" — that talks to the same agent and lets you pick work back up on desktop or the web app. The launch posts passed ~1.3M views on X within hours, the largest reach of any Hermes release tracked so far. No price change was announced and Hermes Cloud still has no published price. A capability/access signal: Hermes closes the "terminal → desktop → web → mobile" loop and becomes reachable from anywhere. ([launch](https://x.com/NousResearch/status/2133245112713109840), [direct links](https://x.com/NousResearch/status/2133260302691303769))
+
 ### 2026-12-17
 - ⭐ **Hermes Agent v1.0.5 + v1.0.6 (Dec 16):** two same-day stable patches. **v1.0.6** fixes a Hermes Cloud mobile push-notification pairing bug — pairing could succeed while the Team Gateway left push notifications disconnected, and restarting the gateway didn't help; Hermes now keeps outgoing push notifications available in relay mode and remembers a restart result across gateway processes. Also: Desktop crash-recovery notice, Chat inline-image shrinking + a guard against session reset on oversized provider requests, and clearer Terminal gateway timeout messages. **v1.0.5** adds named SSH machines as agent devices with a `hermes machines` command, Cloud machine labels on hover, Codex quota reset times, Kling 4.5 Preview, and video/audio/camera controls. A reliability/access signal, especially for Hermes Cloud + mobile setups. ([v1.0.6](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6), [v1.0.5](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5))
 
