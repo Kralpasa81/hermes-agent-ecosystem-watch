@@ -12,6 +12,10 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-19
+- ⭐ **Claude Code — Sonnet 4.6 leaves the model list (Dec 17):** Claude Sonnet 4.6 departs the Claude Code model selector on Pro / Max / Ultra, and Anthropic recommends switching to **Sonnet 5.5** (`/model` if a session doesn't switch). A limits/access signal forcing migration for anyone still pinned to Sonnet 4.6. ([help center](https://support.claude.com/en/articles/18537562))
+- ⭐ **Gemini Helium enters Hermes (canary, Dec 19):** the `canary.20261219T064340Z-v1.0.7` build adds Google Gemini Helium to the OpenRouter curated model list with its minimal thinking floor — a new provider/model option for Hermes. A modest capability signal. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261219T064340Z-v1.0.7))
+
 ### 2026-12-18
 - ⭐ **Hermes Agent mobile app (Dec 16):** Nous shipped a first-party Hermes client for iOS / iPadOS / Android — "optimized for iPhone Duo and iPad" — that talks to the same agent and lets you pick work back up on desktop or the web app. The launch posts passed ~1.3M views on X within hours, the largest reach of any Hermes release tracked so far. No price change was announced and Hermes Cloud still has no published price. A capability/access signal: Hermes closes the "terminal → desktop → web → mobile" loop and becomes reachable from anywhere. ([launch](https://x.com/NousResearch/status/2133245112713109840), [direct links](https://x.com/NousResearch/status/2133260302691303769))
 

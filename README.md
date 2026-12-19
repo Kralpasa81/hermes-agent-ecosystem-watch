@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-18](daily/2026-12-18.md)
+Latest daily note: [2026-12-19](daily/2026-12-19.md)
 
-- **Latest Hermes signal:** **Hermes Agent mobile app (Dec 16)** — a first-party client for iOS / iPadOS / Android that talks to the same agent and lets you pick work back up on desktop/web (optimized for iPhone Duo and iPad; ~1.3M views on X within hours). Same window: **Kling 4.5** lands in Hermes via a Nous Portal subscription (Dec 17). ([launch](https://x.com/NousResearch/status/2133245112713109840), [Kling](https://x.com/Teknium/status/2132939600171814996))
-- **Latest ecosystem signal:** **OpenAI Codex CLI 0.178.0** makes **GPT-6.3 Astra the default model** (also on Bedrock/Vertex), and OpenAI folds ChatGPT + Codex into a shared usage allowance. ([changelog](https://developers.openai.com/codex/changelog))
+- **Latest Hermes signal:** **Gemini Helium enters Hermes** — the Dec 19 canary (`canary.20261219T064340Z-v1.0.7`) adds Google Gemini Helium to the OpenRouter curated model list (with its minimal thinking floor), plus Desktop custom accent colors and cron/gateway fixes. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261219T064340Z-v1.0.7))
+- **Latest ecosystem signal:** **Claude Code retires Sonnet 4.6** — the model leaves the Claude Code list on Dec 17 (Pro/Max/Ultra); Anthropic points users to Sonnet 5.5. ([help center](https://support.claude.com/en/articles/18537562))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-18
+- **Last update:** 2026-12-19
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
