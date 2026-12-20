@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-19](daily/2026-12-19.md)
+Latest daily note: [2026-12-20](daily/2026-12-20.md)
 
-- **Latest Hermes signal:** **Gemini Helium enters Hermes** — the Dec 19 canary (`canary.20261219T064340Z-v1.0.7`) adds Google Gemini Helium to the OpenRouter curated model list (with its minimal thinking floor), plus Desktop custom accent colors and cron/gateway fixes. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261219T064340Z-v1.0.7))
-- **Latest ecosystem signal:** **Claude Code retires Sonnet 4.6** — the model leaves the Claude Code list on Dec 17 (Pro/Max/Ultra); Anthropic points users to Sonnet 5.5. ([help center](https://support.claude.com/en/articles/18537562))
+- **Latest Hermes signal:** **Hermes Agent v1.0.8** (Dec 19) — a stable rollup of 416 PRs across every channel; curated notes still deferred to v1.1.0. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8))
+- **Latest ecosystem signal:** **MCP skills reach GA in Claude Code 2.1.353** (Dec 18) — an MCP server can now ship reusable task instructions alongside its tools. ([changelog](https://code.claude.com/docs/en/changelog))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-19
+- **Last update:** 2026-12-20
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.

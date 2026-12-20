@@ -12,6 +12,10 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-20
+- ⭐ **MCP skills reach GA in Claude Code (2.1.353, Dec 18):** an MCP server can now ship reusable task instructions ("skills") alongside its tools, loaded as part of the default toolkit — teams package know-how once instead of wiring each integration by hand. The same week, the **MCP Python SDK 2.4.0** shipped the Agent Skills extension as a beta (with a built-in OAuth client and a Python 3.11+ floor). An interoperability signal for the whole MCP surface — including Hermes' own skills. ([Claude Code changelog](https://code.claude.com/docs/en/changelog), [Python SDK](https://github.com/modelcontextprotocol/python-sdk/releases))
+- ⭐ **Hermes Agent v1.0.8 (Dec 19):** a stable rollup of 416 PRs (2,058 commits, 2,159 files) into every channel — CLI, desktop, Microsoft Store, Docker, Hermes Cloud. No curated notes yet (deferred to v1.1.0), so it's a capability/access signal rather than a feature headline. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8))
+
 ### 2026-12-19
 - ⭐ **Claude Code — Sonnet 4.6 leaves the model list (Dec 17):** Claude Sonnet 4.6 departs the Claude Code model selector on Pro / Max / Ultra, and Anthropic recommends switching to **Sonnet 5.5** (`/model` if a session doesn't switch). A limits/access signal forcing migration for anyone still pinned to Sonnet 4.6. ([help center](https://support.claude.com/en/articles/18537562))
 - ⭐ **Gemini Helium enters Hermes (canary, Dec 19):** the `canary.20261219T064340Z-v1.0.7` build adds Google Gemini Helium to the OpenRouter curated model list with its minimal thinking floor — a new provider/model option for Hermes. A modest capability signal. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261219T064340Z-v1.0.7))
