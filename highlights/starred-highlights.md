@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-21
+- ⭐ **Hermes computer-use in ordinary chats (canary, Dec 21):** the `canary.20261221T065238Z-v1.0.8` build lets Hermes use desktop programs in a normal conversation **without a launch flag**, and pairs it with a large approvals/policy overhaul — targeted tool-policy rules with **strictest-wins precedence**, a **preapproved-only chat mode** that reports skipped actions, saving rules from expired prompts, and approval cards that show a command's sandbox reach plus the real recipient/target (refusing once-only reuse). A capability + control/safety signal for the always-on Hermes surface. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261221T065238Z-v1.0.8))
+
 ### 2026-12-20
 - ⭐ **MCP skills reach GA in Claude Code (2.1.353, Dec 18):** an MCP server can now ship reusable task instructions ("skills") alongside its tools, loaded as part of the default toolkit — teams package know-how once instead of wiring each integration by hand. The same week, the **MCP Python SDK 2.4.0** shipped the Agent Skills extension as a beta (with a built-in OAuth client and a Python 3.11+ floor). An interoperability signal for the whole MCP surface — including Hermes' own skills. ([Claude Code changelog](https://code.claude.com/docs/en/changelog), [Python SDK](https://github.com/modelcontextprotocol/python-sdk/releases))
 - ⭐ **Hermes Agent v1.0.8 (Dec 19):** a stable rollup of 416 PRs (2,058 commits, 2,159 files) into every channel — CLI, desktop, Microsoft Store, Docker, Hermes Cloud. No curated notes yet (deferred to v1.1.0), so it's a capability/access signal rather than a feature headline. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8))
