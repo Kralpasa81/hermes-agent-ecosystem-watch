@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-22](daily/2026-12-22.md)
+Latest daily note: [2026-12-23](daily/2026-12-23.md)
 
-- **Latest Hermes signal:** **v1.0.8 feature notes now published** (Dec 22) — the stable patch's real contents surface: project sharing across agents, staggered-start scheduled jobs, webhook event queueing, shell hooks waking idle sessions, and Cloud-agent copying. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8))
+- **Latest Hermes signal:** **Claude Opus 5.6 + Sonnet 5.6 enter the Hermes model list** (canary, Dec 22) — the Anthropic generation becomes selectable inside Hermes, alongside live OAuth provider health notifications and experimental skill-catalog registration. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8))
 - **Latest ecosystem signal:** **Claude Opus 5.6 + Sonnet 5.6** (Dec 21) — Anthropic's new flagship tops the Artificial Analysis Intelligence Index at ~half the prior per-task cost, with unchanged token pricing and a new fast mode. ([announcement](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-22
+- **Last update:** 2026-12-23
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.

@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-23
+- ⭐ **Claude Opus 5.6 + Sonnet 5.6 reach the Hermes model list (canary, Dec 22):** the `canary.20261222T064612Z-v1.0.8` build makes Anthropic's new flagship/workhorse generation selectable inside Hermes itself, so the Opus 5.6 capability + cost signal becomes directly actionable for Hermes users. The same build adds live OAuth provider health notifications with one-click refresh (CLI/TUI/Desktop), experimental skill-catalog registration, provider skill sources in Desktop, and gateway portal status/drain verbs. A capability/access signal; canary only for now. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8))
+
 ### 2026-12-22
 - ⭐ **Claude Opus 5.6 + Sonnet 5.6 (Anthropic, Dec 21):** a new flagship + workhorse generation three months after 5.5. **Opus 5.6 tops the Artificial Analysis Intelligence Index at less than half the cost per task of the previous leader**, with stronger complex coding, knowledge work, and interactive artifacts; **Sonnet 5.6** becomes the default on the free plan. Token pricing is unchanged ($4/$20M Opus, $2/$10M Sonnet), the 1M-token context stays, and **Opus 5.6 adds a fast mode (~2.5×, $8/$40M)**. Anthropic also shipped **Claude 3D Builds** and tightened safeguards against helping pre-train external models. A capability + cost signal for the Claude Code / agent ecosystem. ([announcement](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6))
 
