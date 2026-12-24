@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-23](daily/2026-12-23.md)
+Latest daily note: [2026-12-24](daily/2026-12-24.md)
 
-- **Latest Hermes signal:** **Claude Opus 5.6 + Sonnet 5.6 enter the Hermes model list** (canary, Dec 22) — the Anthropic generation becomes selectable inside Hermes, alongside live OAuth provider health notifications and experimental skill-catalog registration. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8))
-- **Latest ecosystem signal:** **Claude Opus 5.6 + Sonnet 5.6** (Dec 21) — Anthropic's new flagship tops the Artificial Analysis Intelligence Index at ~half the prior per-task cost, with unchanged token pricing and a new fast mode. ([announcement](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6))
+- **Latest Hermes signal:** **Hermes Agent v1.1.0 (stable, Dec 23)** — the first full curated release of the 1.x line: Opus 5.6 / Sonnet 5.6 / GPT-6.3 Astra / Gemini Helium / Inkling 2 Mini / DeepSeek V4.1 Flash become selectable, a new `hermes_sdk` plugin SDK and Desktop plugin surfaces land, `hermes update` checks state compatibility before changing anything, and language servers flip to opt-in. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0))
+- **Latest ecosystem signal:** **GitHub Copilot desktop app** — a standalone desktop client for managing coding agents, issues, PRs, and sessions, aimed at Claude Code and Codex. ([The New Stack](https://thenewstack.io/github-copilot-desktop-app/))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-23
+- **Last update:** 2026-12-24
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.

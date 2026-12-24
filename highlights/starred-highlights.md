@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-24
+- ⭐ **Hermes Agent v1.1.0 (stable, Dec 23):** the first full curated release of the 1.x line (263 changes). **Claude Opus 5.6 / Sonnet 5.6, GPT-6.3 Astra (audio+video, Persistent reasoning), Gemini Helium, Inkling 2 Mini (local 16 GB GPU), and DeepSeek V4.1 Flash (1214)** all become selectable in Hermes pickers; a new **`hermes_sdk`** plugin SDK ships (`register(ctx)` deprecated for new plugins) with **Desktop plugin surfaces** (a tool can drive its own Desktop window, embed a site with its own storage, `useChatOverlay`); **language servers flip to opt-in** (they no longer self-download after one consumed 92 GiB); **`hermes update` checks state compatibility** before changing anything (`--check-state-compat`); NeMo Relay moves to 1.x (`hermes doctor`). A capability + workflow + safety signal for every Hermes surface. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0))
+
 ### 2026-12-23
 - ⭐ **Claude Opus 5.6 + Sonnet 5.6 reach the Hermes model list (canary, Dec 22):** the `canary.20261222T064612Z-v1.0.8` build makes Anthropic's new flagship/workhorse generation selectable inside Hermes itself, so the Opus 5.6 capability + cost signal becomes directly actionable for Hermes users. The same build adds live OAuth provider health notifications with one-click refresh (CLI/TUI/Desktop), experimental skill-catalog registration, provider skill sources in Desktop, and gateway portal status/drain verbs. A capability/access signal; canary only for now. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8))
 
