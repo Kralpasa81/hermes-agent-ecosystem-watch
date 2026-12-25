@@ -12,6 +12,10 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-25
+- ⭐ **Ollama native agent runtime (v0.40.26, Dec 24):** Ollama ships a built-in, still-experimental coding agent behind `ollama run -x` — a local model (128K+ context) reads/writes/edits files and runs Bash/PowerShell with **Ask / Full / Auto** permission modes (Auto delegates to a reviewer model by default). A first-party self-hosted counter to Claude Code / Codex, putting a local coding agent directly in the hands of self-hosted users. ([release](https://github.com/ollama/ollama/releases/tag/v0.40.26))
+- ⭐ **OpenAI Agents API prebuilt agents (Dec 23):** code review (`openai-code-review-v1`), CI diagnosis (`openai-ci-v1`), and security review (`openai-security-v1`) ship as customizable, drop-in agents carrying OpenAI's own prompts/skills and read-only GitHub tools. A capability signal for agent-native delivery-pipeline workflows. ([toolsift briefing](https://toolsift.ai/agent-news/2026-12-24))
+
 ### 2026-12-24
 - ⭐ **Hermes Agent v1.1.0 (stable, Dec 23):** the first full curated release of the 1.x line (263 changes). **Claude Opus 5.6 / Sonnet 5.6, GPT-6.3 Astra (audio+video, Persistent reasoning), Gemini Helium, Inkling 2 Mini (local 16 GB GPU), and DeepSeek V4.1 Flash (1214)** all become selectable in Hermes pickers; a new **`hermes_sdk`** plugin SDK ships (`register(ctx)` deprecated for new plugins) with **Desktop plugin surfaces** (a tool can drive its own Desktop window, embed a site with its own storage, `useChatOverlay`); **language servers flip to opt-in** (they no longer self-download after one consumed 92 GiB); **`hermes update` checks state compatibility** before changing anything (`--check-state-compat`); NeMo Relay moves to 1.x (`hermes doctor`). A capability + workflow + safety signal for every Hermes surface. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0))
 

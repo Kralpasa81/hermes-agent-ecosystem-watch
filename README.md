@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-24](daily/2026-12-24.md)
+Latest daily note: [2026-12-25](daily/2026-12-25.md)
 
 - **Latest Hermes signal:** **Hermes Agent v1.1.0 (stable, Dec 23)** — the first full curated release of the 1.x line: Opus 5.6 / Sonnet 5.6 / GPT-6.3 Astra / Gemini Helium / Inkling 2 Mini / DeepSeek V4.1 Flash become selectable, a new `hermes_sdk` plugin SDK and Desktop plugin surfaces land, `hermes update` checks state compatibility before changing anything, and language servers flip to opt-in. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0))
-- **Latest ecosystem signal:** **GitHub Copilot desktop app** — a standalone desktop client for managing coding agents, issues, PRs, and sessions, aimed at Claude Code and Codex. ([The New Stack](https://thenewstack.io/github-copilot-desktop-app/))
+- **Latest ecosystem signal:** **Ollama native agent runtime (v0.40.26)** — a built-in local coding agent behind `ollama run -x` with Ask / Full / Auto permission modes, competing at the self-hosted end of the Claude Code / Codex category. ([release](https://github.com/ollama/ollama/releases/tag/v0.40.26))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-24
+- **Last update:** 2026-12-25
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
