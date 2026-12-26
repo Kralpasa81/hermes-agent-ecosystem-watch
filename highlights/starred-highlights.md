@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-26
+- ⭐ **Hermes Agent v1.1.1 (patch, Dec 24):** fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway and rolls up 45 PRs merged since v1.1.0 into every channel (desktop apps, Microsoft Store, CLI, Docker, Hermes Cloud). A reliability/access fix for the mobile surface — the first Hermes release since v1.1.0. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1))
+
 ### 2026-12-25
 - ⭐ **Ollama native agent runtime (v0.40.26, Dec 24):** Ollama ships a built-in, still-experimental coding agent behind `ollama run -x` — a local model (128K+ context) reads/writes/edits files and runs Bash/PowerShell with **Ask / Full / Auto** permission modes (Auto delegates to a reviewer model by default). A first-party self-hosted counter to Claude Code / Codex, putting a local coding agent directly in the hands of self-hosted users. ([release](https://github.com/ollama/ollama/releases/tag/v0.40.26))
 - ⭐ **OpenAI Agents API prebuilt agents (Dec 23):** code review (`openai-code-review-v1`), CI diagnosis (`openai-ci-v1`), and security review (`openai-security-v1`) ship as customizable, drop-in agents carrying OpenAI's own prompts/skills and read-only GitHub tools. A capability signal for agent-native delivery-pipeline workflows. ([toolsift briefing](https://toolsift.ai/agent-news/2026-12-24))
