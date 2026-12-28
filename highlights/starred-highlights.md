@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2026-12-28
+- ⭐ **Hermes Agent v1.1.2 (patch, Dec 27):** a broad patch (1,128 commits / 343 PRs) that lands several workflow-shaping changes at once — a **trial to schedule repeat tasks** (Hermes offers to repeat a finished task, opt-in only, one offer per chat), **Desktop file history** with preview/compare/restore and "Show in Explorer", **cross-machine group chats with no setup**, a **review dialog for pending memory changes**, approval cards that **draw the actual guarded-write change**, and an **opt-in fallback when a Nous plan limit is hit**. A capability + reliability + limits/access signal for the automation, memory, and gateway surface. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2))
+
 ### 2026-12-26
 - ⭐ **Hermes Agent v1.1.1 (patch, Dec 24):** fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway and rolls up 45 PRs merged since v1.1.0 into every channel (desktop apps, Microsoft Store, CLI, Docker, Hermes Cloud). A reliability/access fix for the mobile surface — the first Hermes release since v1.1.0. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1))
 
