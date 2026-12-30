@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-29](daily/2026-12-29.md)
+Latest daily note: [2026-12-30](daily/2026-12-30.md)
 
-- **Latest Hermes signal:** **Hermes Agent canary `canary.20261229T064713Z-v1.1.2` (Dec 29)** — the first canary since v1.1.2 stable lands **compaction phase 2 foundation** (engine roles, `CompactionConfig`, `CompactionTurnState`, `apply_config`, lint scope) as groundwork for the context/compaction machinery, plus a ChatGPT-login Codex WebSocket efficiency change, a `gateway:talaria` managed-gateway skill guide, and a large batch of plugin-catalog entries. Stable remains **v1.1.2** (Dec 27). ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2))
-- **Latest ecosystem signal:** **Ollama native agent runtime (v0.40.26)** — a built-in local coding agent behind `ollama run -x` with Ask / Full / Auto permission modes, competing at the self-hosted end of the Claude Code / Codex category. ([release](https://github.com/ollama/ollama/releases/tag/v0.40.26))
+- **Latest Hermes signal:** **Hermes Agent canary `canary.20261230T064714Z-v1.1.2` (Dec 30)** — a follow-up canary continuing **compaction phase 2** (typed agent config, turn-state latches, route-credential role), plus single-classification turn outcomes, consolidated rate-limit cooldown (`fallback_cooldown`), a Desktop composer that can **choose/create/open a project**, and a broad bug-fix batch. Stable remains **v1.1.2** (Dec 27). ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2))
+- **Latest ecosystem signal:** **Google Cloud Antigravity Swarm + Gemini Orchestrator** — the multi-agent `/swarm` workflow and a Carbon-planner / Hydrogen-executor **Gemini Orchestrator** reach Google Cloud customers. ([SecurityBrief](https://securitybrief.asia/story/google-cloud-adds-swarm-gemini-orchestrator-to-antigravity))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-29
+- **Last update:** 2026-12-30
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
