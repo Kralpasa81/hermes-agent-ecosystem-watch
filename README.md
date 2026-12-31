@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-30](daily/2026-12-30.md)
+Latest daily note: [2026-12-31](daily/2026-12-31.md)
 
-- **Latest Hermes signal:** **Hermes Agent canary `canary.20261230T064714Z-v1.1.2` (Dec 30)** — a follow-up canary continuing **compaction phase 2** (typed agent config, turn-state latches, route-credential role), plus single-classification turn outcomes, consolidated rate-limit cooldown (`fallback_cooldown`), a Desktop composer that can **choose/create/open a project**, and a broad bug-fix batch. Stable remains **v1.1.2** (Dec 27). ([release](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2))
-- **Latest ecosystem signal:** **Google Cloud Antigravity Swarm + Gemini Orchestrator** — the multi-agent `/swarm` workflow and a Carbon-planner / Hydrogen-executor **Gemini Orchestrator** reach Google Cloud customers. ([SecurityBrief](https://securitybrief.asia/story/google-cloud-adds-swarm-gemini-orchestrator-to-antigravity))
+- **Latest Hermes signal:** no new release today — latest canary remains `canary.20261230T064714Z-v1.1.2` (Dec 30), stable **v1.1.2** (Dec 27).
+- **Latest ecosystem signal:** **Google Jules shuts down (Dec 31)** — Google's coding agent closes today after being read-only since Nov 11; several Mistral API models also retire today. ([BeevR roundup](https://beevr.ai/blog/ai-coding-agent-news-december-2026))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-30
+- **Last update:** 2026-12-31
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
