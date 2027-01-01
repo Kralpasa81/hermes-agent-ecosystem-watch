@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2026-12-31](daily/2026-12-31.md)
+Latest daily note: [2027-01-01](daily/2027-01-01.md)
 
-- **Latest Hermes signal:** no new release today — latest canary remains `canary.20261230T064714Z-v1.1.2` (Dec 30), stable **v1.1.2** (Dec 27).
-- **Latest ecosystem signal:** **Google Jules shuts down (Dec 31)** — Google's coding agent closes today after being read-only since Nov 11; several Mistral API models also retire today. ([BeevR roundup](https://beevr.ai/blog/ai-coding-agent-news-december-2026))
+- **Latest Hermes signal:** **TinyASR replaces Whisper as Hermes' default local speech-to-text** (merged Dec 31, fixes through Jan 1) — the local STT engine drops to a ~40 MB download and now installs on Intel Macs and Windows ARM. ([i10x](https://i10x.ai/news/hermes-agent-tinyasr-default-voice-transcription-whisper))
+- **Latest ecosystem signal:** **MCP formalizes a six-month release cycle** — next spec release targeted for March 30, 2027 (`2027-03-30`), replacing the December 2026 target. ([roadmap](https://modelcontextprotocol.io/development/roadmap))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2026-12-31
+- **Last update:** 2027-01-01
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.

@@ -12,6 +12,9 @@ Use this page for developments that meaningfully change:
 
 ## Current starred items
 
+### 2027-01-01
+- ⭐ **Hermes switches its default local speech-to-text to Telegram's TinyASR (merged Dec 31, fixes through Jan 1):** Nous Research replaced the much larger Whisper base model with TinyASR (Apache 2.0), cutting the local transcription engine to a **~40 MB download** and making it installable on **Intel Macs and Windows ARM** where Whisper could not. A Dec 31 fix already lifted short Arabic phrases from 0/18 to 12/18 recognized in the right language. Still in test builds (no stable release yet), but a concrete install-size + platform-coverage change for local voice input. ([i10x](https://i10x.ai/news/hermes-agent-tinyasr-default-voice-transcription-whisper), [releases](https://github.com/NousResearch/hermes-agent/releases))
+
 ### 2026-12-28
 - ⭐ **Hermes Agent v1.1.2 (patch, Dec 27):** a broad patch (1,128 commits / 343 PRs) that lands several workflow-shaping changes at once — a **trial to schedule repeat tasks** (Hermes offers to repeat a finished task, opt-in only, one offer per chat), **Desktop file history** with preview/compare/restore and "Show in Explorer", **cross-machine group chats with no setup**, a **review dialog for pending memory changes**, approval cards that **draw the actual guarded-write change**, and an **opt-in fallback when a Nous plan limit is hit**. A capability + reliability + limits/access signal for the automation, memory, and gateway surface. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2))
 
