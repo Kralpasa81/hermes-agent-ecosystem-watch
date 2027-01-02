@@ -15,13 +15,13 @@ A curated GitHub watch repo for **Hermes Agent**, Hermes-adjacent tooling, and t
 - `highlights/starred-highlights.md` — highest-signal developments only
 
 ## Current snapshot
-Latest daily note: [2027-01-01](daily/2027-01-01.md)
+Latest daily note: [2027-01-02](daily/2027-01-02.md)
 
-- **Latest Hermes signal:** **TinyASR replaces Whisper as Hermes' default local speech-to-text** (merged Dec 31, fixes through Jan 1) — the local STT engine drops to a ~40 MB download and now installs on Intel Macs and Windows ARM. ([i10x](https://i10x.ai/news/hermes-agent-tinyasr-default-voice-transcription-whisper))
-- **Latest ecosystem signal:** **MCP formalizes a six-month release cycle** — next spec release targeted for March 30, 2027 (`2027-03-30`), replacing the December 2026 target. ([roadmap](https://modelcontextprotocol.io/development/roadmap))
+- **Latest Hermes signal:** **Hermes Agent v1.1.3 (stable, Jan 1)** — ready-made agents in a new Marketplace "Agents" tab, **TinyASR as the default local speech-to-text** (~35 MB per-language download, 75 languages), and type-to-create routines. ([release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3))
+- **Latest ecosystem signal:** **User-data backlash around the leading agent vendors** — Anthropic's Claude title/location sharing with Sift and an OpenAI Codex analytics bug that captured opted-out diffs. ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift))
 - **Tool watchlist:** [indexes/tool-watchlist.md](indexes/tool-watchlist.md)
 - **Starred highlights:** [highlights/starred-highlights.md](highlights/starred-highlights.md)
-- **Last update:** 2027-01-01
+- **Last update:** 2027-01-02
 
 ## How updates are written
 1. Hermes Agent and Hermes-adjacent changes are checked first.
